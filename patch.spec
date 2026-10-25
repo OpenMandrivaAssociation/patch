@@ -1,7 +1,7 @@
 Summary:	The GNU patch command, for modifying/upgrading files
 Name:		patch
-Version:	2.8
-Release:	2
+Version:	2.8.1
+Release:	1
 License:	GPLv3
 Group:		Text tools
 Url:		https://www.gnu.org/directory/GNU/patch.html
