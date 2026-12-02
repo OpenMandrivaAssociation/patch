@@ -1,10 +1,10 @@
 Summary:	The GNU patch command, for modifying/upgrading files
 Name:		patch
 Version:	2.8.1
-Release:	1
+Release:	2
 License:	GPLv3
 Group:		Text tools
-Url:		https://www.gnu.org/directory/GNU/patch.html
+Url:		https://savannah.gnu.org/projects/patch/
 Source0:	https://ftp.gnu.org/pub/gnu/patch/%{name}-%{version}.tar.xz
 BuildSystem:	autotools
 BuildRequires:	attr-devel
